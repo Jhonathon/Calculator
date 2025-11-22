@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    background: #2d2d2d;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 320px;
+}
+
+.display {
+    margin-bottom: 20px;
+    background: #1a1a1a;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#display {
+    width: 100%;
+    padding: 20px;
+    font-size: 32px;
+    border: none;
+    background: #1a1a1a;
+    color: #00d4ff;
+    text-align: right;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#display::placeholder {
+    color: #666;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    padding: 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #404040;
+    color: #fff;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: #505050;
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn.operator {
+    background: #ff9500;
+    color: #fff;
+}
+
+.btn.operator:hover {
+    background: #ffb143;
+}
+
+.btn.equals {
+    background: #4caf50;
+    color: #fff;
+    grid-column: span 2;
+}
+
+.btn.equals:hover {
+    background: #66bb6a;
+}
+
+.btn.clear {
+    background: #f44336;
+    color: #fff;
+}
+
+.btn.clear:hover {
+    background: #ef5350;
+}
+
+.btn.delete {
+    background: #ff6f00;
+    color: #fff;
+}
+
+.btn.delete:hover {
+    background: #ff8f00;
+}
+
+.btn.zero {
+    grid-column: span 2;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+        margin: 20px;
+    }
+
+    .btn {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    #display {
+        font-size: 24px;
+        padding: 15px;
+    }
+}
